@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-data-integrity",
+      "description": "Hero image for data integrity course, showing business charts and graphs on a screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1680276553511-ba211ae1527a?w=1600&h=900&fit=crop",
+      "imageHint": "business charts"
+    },
+    {
+      "id": "hotspot-diagram",
+      "description": "A diagram showing the interconnectedness of data in a housing association.",
+      "imageUrl": "https://images.unsplash.com/photo-1543286386-713bdd548da4?w=1600&h=900&fit=crop",
+      "imageHint": "data diagram"
+    }
+  ]
+}
